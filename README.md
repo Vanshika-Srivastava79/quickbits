@@ -1,4 +1,4 @@
-# QuickBits ⚡
+# QuickBits 
 
 A quiz platform I built to practice Spring Boot and REST APIs.
 Pick a category, answer 10 questions, see how you rank.
