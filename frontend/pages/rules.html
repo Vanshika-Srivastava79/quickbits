@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuickBits — Setup</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<main class="container">
+    <section class="card">
+
+        <div class="page-header">
+            <a href="../index.html" class="back-link">← Back</a>
+            <h2>Before you start</h2>
+        </div>
+
+        <!-- player name -->
+        <div class="form-group">
+            <label for="playerName">Your name</label>
+            <input
+                type="text"
+                id="playerName"
+                maxlength="30"
+                placeholder="Enter your name"
+                autocomplete="off"
+            >
+        </div>
+
+        <!-- category picker -->
+        <div class="form-group">
+            <label>Pick a category</label>
+            <div class="pill-group" id="categoryPills">
+                <button class="pill" data-value="Java">Java</button>
+                <button class="pill" data-value="SQL">SQL</button>
+                <button class="pill" data-value="Spring">Spring</button>
+                <button class="pill" data-value="General">General</button>
+            </div>
+        </div>
+
+        <!-- rules -->
+        <div class="rules-box">
+            <p class="rules-title">Quiz rules</p>
+            <ul class="rules-list">
+                <li>10 questions per quiz</li>
+                <li>15 seconds to answer each question</li>
+                <li>Question auto-skips if time runs out</li>
+                <li>You cannot go back to a previous question</li>
+                <li>Your score is saved to the leaderboard</li>
+            </ul>
+        </div>
+
+        <p id="errorMsg" class="error-msg" style="display:none"></p>
+
+        <button id="startBtn" class="btn btn-primary" style="width:100%;margin-top:0.5rem">
+            Start Quiz
+        </button>
+
+    </section>
+</main>
+
+<script src="../js/api.js"></script>
+<script src="../js/rules.js"></script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuickBits — Result</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<main class="container">
+    <section class="card">
+
+        <!-- score section -->
+        <div class="result-top">
+            <div class="score-circle" id="scoreCircle">
+                <span class="score-number" id="scoreNumber">0%</span>
+            </div>
+            <p id="playerGreeting" class="result-greeting"></p>
+            <p id="motivationalMsg" class="result-msg muted"></p>
+        </div>
+
+        <!-- stats row -->
+        <div class="stats-row">
+            <div class="stat-box">
+                <span class="stat-value" id="correctCount">—</span>
+                <span class="stat-label">Correct</span>
+            </div>
+            <div class="stat-box">
+                <span class="stat-value" id="wrongCount">—</span>
+                <span class="stat-label">Wrong</span>
+            </div>
+            <div class="stat-box">
+                <span class="stat-value" id="timeTaken">—</span>
+                <span class="stat-label">Time taken</span>
+            </div>
+        </div>
+
+        <!-- action buttons -->
+        <div class="result-actions">
+            <button id="reviewBtn" class="btn btn-outline">Review Answers</button>
+            <a href="../pages/leaderboard.html" class="btn btn-outline">Leaderboard</a>
+            <a href="../index.html" class="btn btn-primary">Play Again</a>
+        </div>
+
+        <!-- review section (hidden by default) -->
+        <div id="reviewSection" style="display:none; margin-top:1.5rem">
+            <p class="section-label">Answer Review</p>
+            <div id="reviewList"></div>
+        </div>
+
+    </section>
+</main>
+
+<script src="../js/api.js"></script>
+<script src="../js/result.js"></script>
+</body>
+</html>

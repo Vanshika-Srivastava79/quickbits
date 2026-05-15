@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuickBits — Leaderboard</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<main class="container">
+    <section class="card">
+
+        <div class="page-header">
+            <a href="../index.html" class="back-link">← Home</a>
+            <h2>Leaderboard</h2>
+        </div>
+
+        <!-- filter row -->
+        <div class="filter-row">
+            <select id="categoryFilter">
+                <option value="">All categories</option>
+                <option value="Java">Java</option>
+                <option value="SQL">SQL</option>
+                <option value="Spring">Spring</option>
+                <option value="General">General</option>
+            </select>
+
+            <button id="loadBtn" class="btn btn-primary">Load</button>
+        </div>
+
+        <p id="statusMsg" class="muted" style="margin-top:0.8rem"></p>
+
+        <div id="tableWrap" style="margin-top:1rem"></div>
+
+    </section>
+</main>
+
+<script src="../js/api.js"></script>
+<script src="../js/leaderboard.js"></script>
+</body>
+</html>

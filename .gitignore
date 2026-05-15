@@ -1,0 +1,7 @@
+backend/target/
+backend/src/main/resources/application.properties
+backend/src/test/resources/application.properties
+.idea/
+*.iml
+.DS_Store
+*.log
